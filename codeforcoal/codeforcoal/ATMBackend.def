@@ -1,0 +1,10 @@
+LIBRARY codeforcoal
+EXPORTS
+    LoginUser
+    GetBalance
+    Deposit
+    Withdraw
+    ChangePIN
+    GetTotalBalance
+    GetAllUserIDs
+    GetUserBalanceByIndex
